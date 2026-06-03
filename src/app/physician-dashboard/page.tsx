@@ -44,7 +44,7 @@ function ImportedBadge() {
   return (
     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-teal-50 border border-teal-200 rounded-full text-xs font-semibold text-teal-700">
       <CheckCircle className="w-3 h-3" strokeWidth={2.5} />
-      Imported from Visentia Intake AI
+      Imported from IntakeAI
     </span>
   );
 }
@@ -86,14 +86,14 @@ export default function PhysicianDashboard() {
               <div className="w-7 h-7 rounded bg-white/20 flex items-center justify-center">
                 <span className="text-xs font-black text-white">Rx</span>
               </div>
-              <span className="font-bold text-sm tracking-tight text-white">ChartFlow EMR</span>
+              <span className="font-bold text-sm tracking-tight text-white">MedChart EMR</span>
             </div>
             <span className="text-white/30 text-xs">|</span>
             <span className="text-white/60 text-xs">v12.4.1</span>
           </div>
 
           <div className="flex items-center gap-4 text-xs text-white/70">
-            <span>Provider: Dr. R. Doshi, MD</span>
+            <span>Provider: Dr. Provider, MD</span>
             <span className="text-white/30">|</span>
             <span>Location: Main Clinic</span>
             <span className="text-white/30">|</span>
@@ -128,10 +128,10 @@ export default function PhysicianDashboard() {
             </div>
           ))}
 
-          {/* Visentia import indicator */}
+          {/* AI import indicator */}
           <div className="ml-auto flex items-center gap-2 px-3 py-1.5 bg-teal-500/20 border border-teal-400/40 rounded-lg">
             <div className="w-1.5 h-1.5 rounded-full bg-teal-400 animate-pulse" />
-            <span className="text-xs font-semibold text-teal-300">Visentia AI Import Ready</span>
+            <span className="text-xs font-semibold text-teal-300">IntakeAI Import Ready</span>
           </div>
         </div>
       </header>
@@ -160,14 +160,14 @@ export default function PhysicianDashboard() {
             ))}
           </nav>
 
-          {/* Back to Visentia */}
+          {/* Back to IntakeAI */}
           <div className="p-3 border-t border-slate-100">
             <button
               onClick={() => router.push('/emr')}
               className="w-full flex items-center gap-2 px-3 py-2 text-xs font-medium text-slate-500 hover:text-slate-800 hover:bg-slate-50 rounded-lg transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
-              Back to Visentia
+              Back to IntakeAI
             </button>
           </div>
         </aside>
@@ -230,7 +230,7 @@ export default function PhysicianDashboard() {
                       { label: 'Age',         value: `${age} years` },
                       { label: 'Sex',         value: '—' },
                       { label: 'Visit Type',  value: visitType },
-                      { label: 'Provider',    value: 'Dr. R. Doshi, MD' },
+                      { label: 'Provider',    value: 'Dr. Provider, MD' },
                       { label: 'Dept',        value: 'Ophthalmology' },
                       { label: 'Insurance',   value: 'BlueCross PPO' },
                       { label: 'Copay',       value: '$30.00' },
@@ -287,7 +287,7 @@ export default function PhysicianDashboard() {
                   <CheckCircle className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" strokeWidth={2} />
                   <div>
                     <p className="text-sm font-semibold text-teal-900">
-                      Automatically populated by Visentia Intake AI
+                      Automatically populated by IntakeAI
                     </p>
                     <p className="text-xs text-teal-700 mt-0.5">
                       Imported {importTs} · Source: AI-assisted patient interview · No manual entry required
@@ -314,7 +314,7 @@ export default function PhysicianDashboard() {
                   <CheckCircle className="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5" strokeWidth={2} />
                   <div>
                     <p className="text-sm font-semibold text-teal-900">
-                      Automatically populated by Visentia Intake AI
+                      Automatically populated by IntakeAI
                     </p>
                     <p className="text-xs text-teal-700 mt-0.5">
                       Imported {importTs} · Synthesized from AI patient interview · Ready to sign
@@ -342,7 +342,7 @@ export default function PhysicianDashboard() {
                         </p>
                       </div>
                       <div className="flex items-center gap-2">
-                        <span className="text-xs text-slate-500">Dr. R. Doshi, MD</span>
+                        <span className="text-xs text-slate-500">Dr. Provider, MD</span>
                         <ChevronRight className="w-4 h-4 text-slate-400" />
                       </div>
                     </div>

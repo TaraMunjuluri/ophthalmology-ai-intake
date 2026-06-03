@@ -45,7 +45,7 @@ export default function CheckInPage() {
             <div className="hidden lg:block space-y-8 pt-4">
               <div>
                 <h1 className="text-3xl font-bold text-slate-900 mb-3 tracking-tight">
-                  Welcome to Visentia
+                  Welcome to IntakeAI
                 </h1>
                 <p className="text-slate-500 leading-relaxed">
                   Tell us a little about yourself before your visit. Our AI will guide you through the rest.

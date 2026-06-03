@@ -156,7 +156,7 @@ export default function Home() {
                     </div>
                     <div className="flex-1 bg-white rounded-lg px-3 py-1.5 text-xs text-slate-400 border border-slate-200 flex items-center gap-2 max-w-xs mx-auto">
                       <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 flex-shrink-0" />
-                      app.visentia.ai/intake
+                      app.intakeai.ai/intake
                     </div>
                   </div>
 
@@ -167,7 +167,7 @@ export default function Home() {
                         <Eye className="w-4 h-4 text-white" strokeWidth={2} />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <p className="text-sm font-semibold text-slate-900">Visentia AI</p>
+                        <p className="text-sm font-semibold text-slate-900">Intake AI</p>
                         <div className="flex items-center gap-1.5">
                           <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                           <p className="text-xs text-slate-500">Active session</p>
@@ -424,7 +424,7 @@ export default function Home() {
                   <div className="w-9 h-9 bg-primary rounded-xl flex items-center justify-center shadow-sm">
                     <Eye className="w-[18px] h-[18px] text-white" strokeWidth={2} />
                   </div>
-                  <span className="text-base font-bold text-slate-900">Visentia</span>
+                  <span className="text-base font-bold text-slate-900">IntakeAI</span>
                 </div>
                 <p className="text-slate-500 text-sm leading-relaxed max-w-xs">
                   AI-native patient intake platform built for modern ophthalmology practices.
@@ -453,7 +453,7 @@ export default function Home() {
             </div>
 
             <div className="border-t border-slate-100 pt-8">
-              <p className="text-slate-400 text-sm">© 2024 Visentia Health, Inc. All rights reserved.</p>
+              <p className="text-slate-400 text-sm">© 2024 IntakeAI Health, Inc. All rights reserved.</p>
             </div>
           </div>
         </footer>

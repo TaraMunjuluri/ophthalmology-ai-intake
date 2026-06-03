@@ -54,7 +54,7 @@ export const ChatInterface: React.FC<ChatInterfaceProps> = ({ onComplete }) => {
     useIntakeStore.getState().clearMessages();
     useIntakeStore.getState().addMessage({
       role: 'assistant',
-      content: `Hi ${patientData.firstName}! I'm Visentia AI, your intake assistant. I'll gather some information about your eyes and vision before your visit. What brings you in today?`,
+      content: `Hi ${patientData.firstName}! I'm Intake AI, your intake assistant. I'll gather some information about your eyes and vision before your visit. What brings you in today?`,
     });
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -214,7 +214,7 @@ export const ChatInterface: React.FC<ChatInterfaceProps> = ({ onComplete }) => {
             <Eye className="w-4 h-4 text-white" strokeWidth={2} />
           </div>
           <div>
-            <p className="font-semibold text-slate-900 text-sm">Visentia AI</p>
+            <p className="font-semibold text-slate-900 text-sm">Intake AI</p>
             <div className="flex items-center gap-1.5">
               <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
               <p className="text-xs text-slate-500">AI Intake Assistant · Active</p>

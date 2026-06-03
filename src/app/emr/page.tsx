@@ -131,7 +131,7 @@ export default function EMRPage() {
       hpi: clinicalNote.hpi,
     },
     metadata: {
-      source: 'Visentia Intake AI',
+      source: 'AI Patient Intake',
       version: '1.0.0',
       fhirFormatted: true,
     },

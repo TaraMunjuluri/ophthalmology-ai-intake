@@ -31,7 +31,7 @@ export const Header: React.FC<HeaderProps> = ({
             <div className="w-9 h-9 bg-primary rounded-xl flex items-center justify-center shadow-sm group-hover:shadow-md transition-all">
               <Eye className="w-[18px] h-[18px] text-white" strokeWidth={2.25} />
             </div>
-            <span className="text-[15px] font-bold text-slate-900 tracking-tight">Visentia</span>
+            <span className="text-[15px] font-bold text-slate-900 tracking-tight">IntakeAI</span>
           </Link>
 
           {/* Center: nav links (landing) or step progress (workflow) */}
